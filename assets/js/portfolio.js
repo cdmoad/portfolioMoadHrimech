@@ -213,6 +213,23 @@ var portfolioData = [
     ],
   },
   {
+    key: "bytebyline",
+    category: "Django",
+    title: "ByteByLine",
+    type: "Personal Project",
+    imageUrl: "/assets/img/portfolio/bytebyline/home.png",
+    images: [
+      "/assets/img/portfolio/bytebyline/home.png",
+      "/assets/img/portfolio/bytebyline/blog.png",
+      "/assets/img/portfolio/bytebyline/article.png",
+    ],
+    projectURL: "https://bytebyline.site/",
+    projectUrlTitle: "Visit Website",
+    description:
+      "A technology publication combining original guides and analysis with an attributed IT news desk. Readers can browse topics, search articles, and follow an RSS feed, while editors manage content through Wagtail.",
+    technologies: ["Django", "Wagtail", "PostgreSQL", "Redis", "Docker", "Nginx"],
+  },
+  {
     key: "myradio",
     category: "React Js",
     title: "MyRadio",
