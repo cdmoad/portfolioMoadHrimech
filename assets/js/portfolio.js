@@ -230,22 +230,6 @@ var portfolioData = [
     technologies: ["Django", "Wagtail", "PostgreSQL", "Redis", "Docker", "Nginx"],
   },
   {
-    key: "myradio",
-    category: "React Js",
-    title: "MyRadio",
-    type: "Personal Project",
-    imageUrl: "/assets/img/portfolio/myradio/home.png",
-    images: [
-      "/assets/img/portfolio/myradio/home.png",
-      "/assets/img/portfolio/myradio/discover.png",
-    ],
-    projectURL: "https://162.35.180.18:9999/",
-    projectUrlTitle: "Live Demo",
-    description:
-      "A responsive live-radio experience for discovering stations from Morocco and around the world, with country and category filters, search, favorites, recently played stations, persistent volume, and browser media controls—no account required.",
-    technologies: ["React", "TypeScript", "Vite", "Radio Browser API", "Docker", "Nginx"],
-  },
-  {
     key: "marocair",
     category: "Django",
     title: "MarocAir",
@@ -260,6 +244,22 @@ var portfolioData = [
     description:
       "A multilingual live aircraft tracker focused on Morocco, with an interactive radar, airport arrivals and departures, flight search, observed traffic statistics, and a versioned public API. It clearly distinguishes unresolved nearby aircraft instead of inventing route data.",
     technologies: ["Django", "Django REST Framework", "PostgreSQL", "Redis", "MapLibre", "Docker", "Nginx"],
+  },
+  {
+    key: "myradio",
+    category: "React Js",
+    title: "MyRadio",
+    type: "Personal Project",
+    imageUrl: "/assets/img/portfolio/myradio/home.png",
+    images: [
+      "/assets/img/portfolio/myradio/home.png",
+      "/assets/img/portfolio/myradio/discover.png",
+    ],
+    projectURL: "https://162.35.180.18:9999/",
+    projectUrlTitle: "Live Demo",
+    description:
+      "A responsive live-radio experience for discovering stations from Morocco and around the world, with country and category filters, search, favorites, recently played stations, persistent volume, and browser media controls—no account required.",
+    technologies: ["React", "TypeScript", "Vite", "Radio Browser API", "Docker", "Nginx"],
   },
   {
     key: "mizan",
