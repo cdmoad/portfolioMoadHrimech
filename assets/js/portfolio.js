@@ -246,6 +246,22 @@ var portfolioData = [
     technologies: ["React", "TypeScript", "Vite", "Radio Browser API", "Docker", "Nginx"],
   },
   {
+    key: "marocair",
+    category: "Django",
+    title: "MarocAir",
+    type: "Personal Project",
+    imageUrl: "/assets/img/portfolio/marocair/radar.png",
+    images: [
+      "/assets/img/portfolio/marocair/radar.png",
+      "/assets/img/portfolio/marocair/statistics.png",
+    ],
+    projectURL: "https://162.35.180.18:8020/radar/",
+    projectUrlTitle: "Live Demo",
+    description:
+      "A multilingual live aircraft tracker focused on Morocco, with an interactive radar, airport arrivals and departures, flight search, observed traffic statistics, and a versioned public API. It clearly distinguishes unresolved nearby aircraft instead of inventing route data.",
+    technologies: ["Django", "Django REST Framework", "PostgreSQL", "Redis", "MapLibre", "Docker", "Nginx"],
+  },
+  {
     key: "mizan",
     category: "Django",
     title: "Mizan Finance",
